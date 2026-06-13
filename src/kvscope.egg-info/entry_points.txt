@@ -1,0 +1,2 @@
+[console_scripts]
+kvscope = kvscope.cli:app
